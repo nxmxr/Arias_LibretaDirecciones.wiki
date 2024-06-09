@@ -1,3 +1,3 @@
 Una libreta de direcciones es una herramienta útil para gestionar tus contactos, almacenando en estas información acerca de los medios de comunicación por el cual podemos contactar a otro individuo. Este proyecto consiste en una simulación de una libreta de direcciones digital basada en CLI (Command Line Interface), el cual realiza funciones básicas como Agregar y Eliminar contactos, Buscar contactos, Imprimir un listado de los contactos almacenados y cargar un listado de contactos desde un archivo.
 
-* # Estado del sistema
+* ## Estado del sistema
