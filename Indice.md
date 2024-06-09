@@ -1,6 +1,4 @@
-Welcome to the Arias_LibretaDirecciones wiki!
 
-## Índice
 A) Descripción
 * A.1: Estado del Sistema
 * A.2: Lista de clases
